@@ -46,7 +46,7 @@ def get_model_response(client, model, system_prompt, user_prompt, response_forma
         ],
         temperature=0.0,
         response_format=response_format,
-        max_tokens=2048
+        max_tokens=8192
     )
     return response.choices[0].message.parsed
 
