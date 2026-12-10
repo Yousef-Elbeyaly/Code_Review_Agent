@@ -6,3 +6,4 @@ def calc_avg(items=[]):
         return total / len(items)
     except:
         return 0
+    
