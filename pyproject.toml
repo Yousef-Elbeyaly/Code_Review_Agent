@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pr-refactoring-agent"
+version = "0.1.0"
+description = "Production-grade LangGraph PR Refactoring Agent"
+requires-python = ">=3.10"
+dependencies = [
+    "langgraph>=0.2.50",
+    "langchain-openai>=0.2.10",
+    "langchain-core>=0.3.20",
+    "pydantic>=2.9.0",
+    "pydantic-settings>=2.6.0",
+    "httpx>=0.27.2",
+    "python-dotenv>=1.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.24.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
